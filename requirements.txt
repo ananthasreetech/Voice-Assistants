@@ -1,0 +1,10 @@
+langchain
+langchain-core
+langchain-community
+langchain-groq
+python-dotenv
+streamlit
+audio-recorder-streamlit
+gTTS
+groq
+tavily-python
